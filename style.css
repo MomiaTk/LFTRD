@@ -1,0 +1,207 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ROOT (variables para escalar fácil) ===== */
+:root {
+    --bg-main: #0f0f0f;
+    --bg-secondary: #181818;
+    --text-main: #f5f5f5;
+    --text-soft: #aaaaaa;
+    --accent: #ff8c42;
+    --accent-soft: #ffb07a;
+}
+
+/* ===== BASE ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: radial-gradient(circle at top, #141414, #0f0f0f);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ===== CONTENEDOR ===== */
+section, header, footer, nav {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding-top: 100px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    letter-spacing: 1px;
+}
+
+.quote {
+    margin-top: 20px;
+    color: var(--text-soft);
+    font-style: italic;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #888;
+}
+
+/* CTA principal */
+.cta {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 22px;
+    background: var(--accent);
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cta:hover {
+    background: var(--accent-soft);
+    transform: scale(1.05);
+}
+
+/* ===== NAV ===== */
+nav {
+    text-align: center;
+    border-top: 1px solid #222;
+    border-bottom: 1px solid #222;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--accent);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-soft);
+}
+
+/* ===== SECCIONES ===== */
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+}
+
+section p {
+    margin-bottom: 15px;
+    color: #ddd;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: var(--accent);
+    color: black;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--accent-soft);
+}
+
+/* ===== DEVLOG ===== */
+.post {
+    background: var(--bg-secondary);
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 4px solid var(--accent);
+    transition: 0.3s;
+}
+
+.post:hover {
+    background: #202020;
+}
+
+.post header {
+    padding: 0;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.post time {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+/* ===== MUNDO ===== */
+#mundo blockquote {
+    text-align: center;
+    font-style: italic;
+    color: #bbb;
+    margin: 20px 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+    border-top: 1px solid #222;
+}
+
+footer a {
+    display: block;
+    margin-top: 10px;
+    color: var(--accent);
+}
+
+/* ===== ANIMACIONES ===== */
+.hidden {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== ATMÓSFERA (overlay sutil) ===== */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 60%, rgba(0,0,0,0.7));
+    pointer-events: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+}
